@@ -2,6 +2,10 @@ Perfect 👍 Let’s create the two important files for your repository:
 
 ---
 
+<p align="center">
+  <img src="https://i.ibb.co/1GyzhSDt/Whats-App-Image-2025-08-21-at-18-17-48-4a5bc6d2.jpg" alt="Expense Tracker Screenshot" width="600"/>
+</p>
+
 ## 1️⃣ **README.md** (put this in your project root)
 
 ```markdown
